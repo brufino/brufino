@@ -86,7 +86,7 @@
     }
     @keyframes beltScroll {
       from { stroke-dashoffset: 0; }
-      to { stroke-dashoffset: 16; }
+      to { stroke-dashoffset: -16; }
     }
 
     .tread-led {
