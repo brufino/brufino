@@ -15,21 +15,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate PokéParty SVG
+      - name: Generate PokéParty SVG and PC Box
         uses: brufino/pokeparty@main
         with:
           output: assets/party.svg
+          collection-output: PC_BOX.md
           starter: umbreon
           party: typhlosion, umbreon, dragonair, pupitar, arcanine
 
-      - name: Commit and push updated SVG
+      - name: Commit and push updated files
         run: |
-          if git diff --quiet assets/party.svg; then
-            echo "No changes to assets/party.svg"
+          if git diff --quiet assets/party.svg PC_BOX.md; then
+            echo "No changes to PokéParty files"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/party.svg
+          git add assets/party.svg PC_BOX.md
           git commit -m "chore: update PokéParty"
           git push

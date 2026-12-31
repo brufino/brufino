@@ -3,7 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/party.svg" alt="Brandon's animated PokéParty roster" width="100%" />
+  <a href="PC_BOX.md">
+    <img src="assets/party.svg" alt="Brandon's animated PokéParty roster — click to view full PC Box" width="100%" />
+  </a>
 </p>
 
 [LinkedIn ↗](https://www.linkedin.com/in/brandon-rufino/)
