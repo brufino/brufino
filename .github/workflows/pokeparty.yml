@@ -20,6 +20,7 @@ jobs:
         with:
           output: assets/party.svg
           starter: umbreon
+          party: typhlosion, umbreon, dragonair, pupitar, arcanine
 
       - name: Commit and push updated SVG
         run: |
