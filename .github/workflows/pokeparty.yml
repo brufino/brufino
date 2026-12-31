@@ -21,7 +21,7 @@ jobs:
           output: assets/party.svg
           collection-output: PC_BOX.md
           starter: umbreon
-          party: typhlosion, umbreon, dragonair, pupitar, arcanine
+          party: typhlosion, umbreon, blastoise, dragonair, pupitar, arcanine
 
       - name: Commit and push updated files
         run: |
