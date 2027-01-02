@@ -1,8 +1,8 @@
 # @brufino's PokéParty PC Box
 
-> **54 / 129** Gen 1–2 families collected · **1,331** contributions (12m) · **6 / 6** Active Party
+> **54 / 129** Gen 1–2 families collected · **1,340** contributions (12m) · **6 / 6** Active Party
 
-**Next milestone:** New catch at 1,350 (`19` commits to go)
+**Next milestone:** New catch at 1,350 (`10` commits to go)
 
 ## Active Party (Best 6)
 
